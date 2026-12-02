@@ -113,6 +113,19 @@ CANDIDATES = [
     },
     {
         "text": (
+            "Daylight is the only ex you can never ghost \u2014 it finds "
+            "you every single morning. SPF 100: the breakup your skin "
+            "has been begging for since 1847."
+        ),
+        "score": 7.5,
+        "note": (
+            "A fresh metaphor (the sun as an ex that keeps showing up), "
+            "but the buy motive is muddled: a breakup with daylight is "
+            "not quite a reason to buy lotion."
+        ),
+    },
+    {
+        "text": (
             "Garlic repels you. The sun kills you. Only one of them has "
             "a lotion for it \u2014 SPF 100: immortality's first "
             "moisturizer, now in a coffin-friendly tube."

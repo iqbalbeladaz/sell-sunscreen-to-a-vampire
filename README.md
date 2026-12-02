@@ -29,7 +29,7 @@ dodging daylight for six centuries and finally has somewhere to be.
 ## Running it
 
 `main.py` (Python 3.13, standard library only, no network) holds a
-shortlist of eight candidate pitches with editorial scores, picks the
+shortlist of nine candidate pitches with editorial scores, picks the
 highest-scoring one that passes the 1–199 character gate, validates it,
 and writes it byte for byte to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`). Two runs write identical bytes.
